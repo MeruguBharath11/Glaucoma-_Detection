@@ -1,0 +1,14 @@
+venv/ 
+*.zip 
+__pycache__/ 
+venv/ 
+*.zip 
+__pycache__/ 
+venv/ 
+*.zip 
+*.rar 
+__pycache__/ 
+venv/ 
+*.zip 
+*.rar 
+__pycache__/ 
